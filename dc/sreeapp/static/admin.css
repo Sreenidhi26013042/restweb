@@ -1,0 +1,83 @@
+body{
+    margin:0;
+    padding:20px;
+    align-items: center;
+    background-color: aqua;
+}
+nav{
+    position: fixed;
+    text-align: center;
+    top:0;
+    left:0;
+    right:0;
+    width:100%;
+    padding:10px;
+}
+nav a
+{
+    text-align: center;
+    color: blue;
+    text-decoration: none;
+    font-size: medium;
+}
+h1{
+    text-align: center;
+    color: rgb(255, 0, 140);
+    font-weight: 100;
+    margin-top:70px;
+
+}
+.admin
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 200px;
+}
+.admin img
+{
+    border-style: solid;
+   height: 200px;
+   width:170px
+
+}
+.ceo
+{
+    border-style: solid;
+    border-radius: 20px;
+}
+.Marketing_Manager
+{
+    border-style: solid;
+    border-radius: 20px;
+}
+.Operating_Manager
+{
+   border-style: solid;
+    border-radius: 20px; 
+}
+.HR
+{
+    border-style: solid;
+    border-radius: 20px;
+}
+.EC 
+{
+    border-style: solid;
+    border-radius: 20px;
+}
+.CS
+{
+    border-style: solid;
+    border-radius: 20px;
+}
+footer
+{
+    position: fixed;
+    text-align: center;
+    bottom: 0;
+    background-color: rgb(123, 26, 119);
+    width:100%;
+    color: red;   
+}

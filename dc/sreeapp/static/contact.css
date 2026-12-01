@@ -1,0 +1,48 @@
+body{
+    background-color: aquamarine;
+    padding:20px;
+    align-items:center;
+}
+nav
+{
+    position: fixed;
+    background-color: antiquewhite;
+    text-align: right;
+    top:0;
+    right: 0;
+    width:100%;
+    padding:3px;
+
+}
+nav a
+{
+    text-decoration: none;
+    font-size: medium;
+    gap: 25px;
+}
+h1{
+    text-align: center;
+    font-size: 80px;
+}
+img{
+   text-align: right;
+   top:10px;
+   width: 67%; 
+
+}
+.contact
+
+{
+    text-align: left;
+    color:palevioletred;
+
+}
+footer
+{
+    position: fixed;
+    text-align: center;
+    bottom: 0;
+    background-color: rgb(123, 26, 119);
+    width:100%;
+    color: red;   
+}
